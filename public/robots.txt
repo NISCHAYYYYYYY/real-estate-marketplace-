@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://backstreet-properties.vercel.app/sitemap.xml
