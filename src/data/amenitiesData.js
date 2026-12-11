@@ -1,0 +1,18 @@
+export const amenitiesList = [
+  { id: "parking", name: "Covered Parking", icon: "Car", category: "Convenience" },
+  { id: "security", name: "24/7 Security & CCTV", icon: "ShieldCheck", category: "Safety" },
+  { id: "power_backup", name: "100% Power Backup", icon: "Zap", category: "Utilities" },
+  { id: "lift", name: "High-Speed Elevators", icon: "ArrowUpDown", category: "Convenience" },
+  { id: "swimming_pool", name: "Infinity Swimming Pool", icon: "Waves", category: "Leisure" },
+  { id: "gym", name: "Fully Equipped Gym", icon: "Dumbbell", category: "Fitness" },
+  { id: "clubhouse", name: "Grand Clubhouse", icon: "Building2", category: "Community" },
+  { id: "park", name: "Landscaped Gardens", icon: "Trees", category: "Nature" },
+  { id: "kids_play", name: "Children's Play Area", icon: "Smile", category: "Family" },
+  { id: "jogging_track", name: "Jogging & Cycling Track", icon: "Footprints", category: "Fitness" },
+  { id: "ev_charging", name: "EV Vehicle Charging", icon: "BatteryCharging", category: "Eco" },
+  { id: "gas_pipeline", name: "Piped Gas Connection", icon: "Flame", category: "Utilities" },
+  { id: "water_supply", name: "24/7 Water Supply", icon: "Droplets", category: "Utilities" },
+  { id: "intercom", name: "Intercom Facility", icon: "PhoneCall", category: "Safety" },
+  { id: "fire_safety", name: "Fire Fighting Systems", icon: "FlameKindling", category: "Safety" },
+  { id: "rainwater", name: "Rainwater Harvesting", icon: "CloudRain", category: "Eco" },
+];
