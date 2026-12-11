@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://backstreet-properties.vercel.app/sitemap.xml
+Sitemap: https://real-estate-marketplace-two-eta.vercel.app/sitemap.xml
